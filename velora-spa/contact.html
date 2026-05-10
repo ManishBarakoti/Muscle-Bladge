@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1c1a17" />
+<title>Contact &amp; Reservations — Velora Spa &amp; Wellness</title>
+<meta name="description" content="Reserve online, call the house, or write to our concierge. We respond within two hours during opening." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__brand">VELORA<sup>&nbsp;EST 2012</sup></a>
+    <nav>
+      <ul class="nav__menu">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="about.html" class="nav__link">About</a></li>
+        <li><a href="services.html" class="nav__link">Services</a></li>
+        <li><a href="packages.html" class="nav__link">Packages</a></li>
+        <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+        <li><a href="contact.html" class="nav__link is-active">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="nav__cta">Reserve</a>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero" style="min-height: 60vh;">
+  <div class="page-hero__media">
+    <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=2000&q=80" alt="Warm spa oils" />
+  </div>
+  <div class="container">
+    <span class="page-hero__crumb"><a href="index.html">Velora</a> · Contact &amp; Reservations</span>
+    <h1 class="page-hero__title">Reserve<br/>your <em>ritual</em>.</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- LEFT: Info -->
+      <div class="reveal">
+        <span class="eyebrow">The House</span>
+        <h2 style="margin: 16px 0 28px; font-size: clamp(2rem, 3.6vw, 3rem);">Visit Velora in<br/><em>Bengaluru</em>.</h2>
+        <p class="lede" style="margin-bottom: 40px;">Our reservations desk responds within two hours during opening. For same-day bookings, we recommend a phone call or WhatsApp message.</p>
+
+        <div class="contact-info__block">
+          <div class="contact-info__label">Address</div>
+          <div class="contact-info__value">12, Garden Crescent<br/>Koramangala 4th Block<br/>Bengaluru 560095</div>
+        </div>
+        <div class="contact-info__block">
+          <div class="contact-info__label">Reservations</div>
+          <div class="contact-info__value">
+            <a href="tel:+919999999999">+91 99999 99999</a><br/>
+            <a href="mailto:reserve@velora.spa">reserve@velora.spa</a>
+          </div>
+        </div>
+        <div class="contact-info__block">
+          <div class="contact-info__label">Hours</div>
+          <div class="contact-info__value">Open daily · 9:00 am to 10:00 pm<br/>Last reservation 8:30 pm</div>
+        </div>
+        <div class="contact-info__block">
+          <div class="contact-info__label">Concierge</div>
+          <div class="contact-info__value">
+            <a href="https://wa.me/919999999999?text=Hello%20Velora" target="_blank" rel="noopener">Message on WhatsApp →</a>
+          </div>
+        </div>
+
+        <div style="display:flex; gap: 14px; margin-top: 40px; flex-wrap:wrap;">
+          <a href="tel:+919999999999" class="btn">Call the house <span class="arrow"></span></a>
+          <a href="https://wa.me/919999999999?text=Hello%20Velora" target="_blank" rel="noopener" class="btn btn--ghost">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="reveal delay-1">
+        <form class="form" data-booking>
+          <span class="eyebrow">Online Appointment</span>
+          <h3 style="margin-top: 16px;">Compose your visit</h3>
+          <p>Please share a few details — we will confirm availability and write back shortly.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label>First name</label>
+              <input type="text" name="name" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label>Phone</label>
+              <input type="tel" name="phone" required placeholder="+91">
+            </div>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" name="email" required placeholder="name@email.com">
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Treatment</label>
+              <select name="service" required>
+                <option value="">Select a ritual</option>
+                <option>Deep Tissue Restoration</option>
+                <option>Aromatherapy Ceremony</option>
+                <option>Hot Stone Therapy</option>
+                <option>Couture Facial</option>
+                <option>Body Spa Ritual</option>
+                <option>Couple's Sanctuary</option>
+                <option>Steam &amp; Sauna Ceremony</option>
+                <option>Relaxation Therapy</option>
+                <option>The Afternoon Retreat</option>
+                <option>The Velora Day</option>
+                <option>The Garden Suite (Couple)</option>
+                <option>The Moon Journey</option>
+                <option>Not sure — please advise</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Preferred date</label>
+              <input type="date" name="date">
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label>Preferred time</label>
+              <select name="time">
+                <option>Morning (9am – 12pm)</option>
+                <option>Afternoon (12pm – 4pm)</option>
+                <option>Evening (4pm – 8pm)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Guests</label>
+              <select name="guests">
+                <option>1 guest</option>
+                <option>2 guests</option>
+                <option>3 – 4 guests</option>
+                <option>Private party (5+)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Anything we should know</label>
+            <textarea name="notes" placeholder="Preferences, conditions, occasion…"></textarea>
+          </div>
+
+          <button type="submit" class="btn" style="width: 100%; justify-content: center;">
+            Submit reservation <span class="arrow"></span>
+          </button>
+
+          <div class="form__note" style="display:none; margin-top: 20px; padding: 14px 18px; background: var(--cream); border-left: 2px solid var(--gold); font-family: var(--font-serif); font-size: 0.95rem; color: var(--earth);"></div>
+
+          <p style="margin-top: 22px; font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--clay);">By submitting, you agree to our reservation &amp; cancellation policy.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section section--tone" style="padding-top: 40px;">
+  <div class="container">
+    <div class="section-head" style="align-items:center;">
+      <div class="reveal">
+        <span class="eyebrow">Find Us</span>
+        <h2>A quiet lane,<br/>a <em>discreet</em> door.</h2>
+      </div>
+      <div class="section-head__aside reveal delay-1">
+        <p>Our entrance is marked only by a small brass plaque reading V. Valet parking is available; the nearest metro is Ejipura station, a five-minute walk.</p>
+      </div>
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps?q=Koramangala%20Bengaluru&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Velora Spa location on Google Maps"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand">VELORA<sup>&nbsp;EST 2012</sup></div>
+        <p class="footer__tag">A sanctuary of rituals, silence and light — composed for those who value time.</p>
+        <div class="footer__social"><a href="#">IG</a><a href="#">FB</a><a href="#">PN</a><a href="#">YT</a></div>
+      </div>
+      <div><h4>The House</h4><ul><li><a href="about.html">About Velora</a></li><li><a href="services.html">Treatments</a></li><li><a href="packages.html">Journeys</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Visit</h4><ul><li>12, Garden Crescent</li><li>Koramangala, Bengaluru</li><li>Open 9am – 10pm, daily</li><li><a href="contact.html">Get directions</a></li></ul></div>
+      <div><h4>Reservations</h4><ul><li><a href="tel:+919999999999">+91 99999 99999</a></li><li><a href="mailto:reserve@velora.spa">reserve@velora.spa</a></li><li><a href="https://wa.me/919999999999" target="_blank" rel="noopener">WhatsApp concierge</a></li><li><a href="contact.html">Book online</a></li></ul></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Velora Spa &amp; Wellness — All rights reserved.</span>
+      <span>Privacy · Terms · Cookie preferences</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <a class="fab-whatsapp" href="https://wa.me/919999999999" target="_blank" rel="noopener" data-label="WhatsApp" aria-label="Chat on WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.3L2 22l4.8-1.6a11 11 0 0 0 16.7-9A11 11 0 0 0 20.5 3.5Zm-8.4 16.8c-1.6 0-3-.4-4.3-1.2l-.3-.2-2.9 1 1-2.8-.2-.3a9 9 0 1 1 6.7 3.5Zm5-6.7c-.3-.1-1.7-.8-2-1-.2-.1-.4-.1-.6.2-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1a7 7 0 0 1-2-1.2 7.6 7.6 0 0 1-1.4-1.7c-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.6-1.5-.8-2-.2-.5-.5-.5-.6-.5H8c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.1 3a11.4 11.4 0 0 0 4.3 3.8c.6.2 1 .4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3Z"/></svg></a>
+  <a class="fab-call" href="tel:+919999999999" data-label="Call Now" aria-label="Call now"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5c-1.3 0-2.5-.2-3.6-.6a1 1 0 0 0-1 .2l-2.2 2.2a15 15 0 0 1-6.6-6.6l2.2-2.2a1 1 0 0 0 .2-1A11.5 11.5 0 0 1 8.5 4 1 1 0 0 0 7.5 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3.5a1 1 0 0 0-1-1Z"/></svg></a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
